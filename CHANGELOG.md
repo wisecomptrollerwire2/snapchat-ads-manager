@@ -23,7 +23,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/PQbCXWCpwRzF2Gc65">
+  <a href="https://share.google/8QCaWl5AmBFiFJQ6q">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-F57F17?style=for-the-badge&logo=google&labelColor=212121&color=FFB300" alt="Open the Guide" />
   </a>
 </div>
@@ -85,7 +85,7 @@ Most Snapchat ads tutorials stop at "boost a story." **This guide builds a real 
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/PQbCXWCpwRzF2Gc65">
+  <a href="https://share.google/8QCaWl5AmBFiFJQ6q">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-F57F17?style=for-the-badge&logo=google&labelColor=212121&color=FFB300" alt="Start the Guide" />
   </a>
 </div>
@@ -236,7 +236,7 @@ Yes — vertical-first specs.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/PQbCXWCpwRzF2Gc65">
+  <a href="https://share.google/8QCaWl5AmBFiFJQ6q">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-F57F17?style=for-the-badge&logo=google&labelColor=212121&color=FFB300" alt="Open the Guide" />
   </a>
 </div>
